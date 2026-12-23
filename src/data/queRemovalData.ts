@@ -1,3 +1,10 @@
+import heroLondonImg from '../assets/images/hero_london_removals_1798022378767.jpg';
+import heroHouseImg from '../assets/images/hero_house_move_1798022380569.jpg';
+import heroOfficeImg from '../assets/images/hero_office_relocation_1798022381263.jpg';
+import packingImg from '../assets/images/service_packing_1798022381578.jpg';
+import assemblyImg from '../assets/images/service_furniture_assembly_1798022381181.jpg';
+import pianoImg from '../assets/images/service_piano_specialist_1798022383412.jpg';
+
 export const COMPANY_INFO = {
   name: 'Que Removal Ltd',
   brandMark: 'Que Removal',
@@ -36,12 +43,12 @@ export const COMPANY_INFO = {
 };
 
 export const IMAGES = {
-  heroLondon: '/src/assets/images/hero_london_removals_1798022378767.jpg',
-  heroHouse: '/src/assets/images/hero_house_move_1798022380569.jpg',
-  heroOffice: '/src/assets/images/hero_office_relocation_1798022381263.jpg',
-  packing: '/src/assets/images/service_packing_1798022381578.jpg',
-  assembly: '/src/assets/images/service_furniture_assembly_1798022381181.jpg',
-  piano: '/src/assets/images/service_piano_specialist_1798022383412.jpg',
+  heroLondon: heroLondonImg,
+  heroHouse: heroHouseImg,
+  heroOffice: heroOfficeImg,
+  packing: packingImg,
+  assembly: assemblyImg,
+  piano: pianoImg,
 } as const;
 
 export interface HeroSlide {

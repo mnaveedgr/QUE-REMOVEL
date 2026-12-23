@@ -15,7 +15,7 @@ export function Footer() {
               className="inline-flex items-center rounded-lg bg-white px-3.5 py-2 mb-4 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7cb3dc]"
             >
               <img
-                src="/assets/aistudio/que_removel_logo_bcd9a1f0.png"
+                src="./assets/aistudio/que_removel_logo_bcd9a1f0.png"
                 alt="Que Removal Ltd"
                 className="h-14 w-auto object-contain"
               />

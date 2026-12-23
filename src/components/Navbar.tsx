@@ -51,7 +51,7 @@ export function Navbar({ onQuoteClick }: NavbarProps) {
           className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#205884] rounded-sm"
         >
           <img
-            src="/assets/aistudio/que_removel_logo_bcd9a1f0.png"
+            src="./assets/aistudio/que_removel_logo_bcd9a1f0.png"
             alt="Que Removal Ltd"
             className="h-16 sm:h-[76px] w-auto object-contain mix-blend-multiply"
           />
