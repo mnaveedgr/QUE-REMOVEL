@@ -1,0 +1,6 @@
+{
+  "name": "Que Removal Ltd",
+  "description": "London-based family-run house removals, office relocations, packing, furniture assembly, piano transport, and man & van hire. Covered by £50,000 goods in transit insurance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
